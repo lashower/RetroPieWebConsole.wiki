@@ -45,6 +45,10 @@ From the monitor page, you can view these performance metrics:
 * File System (How much disk space you have available)
 * Application Stats (What is running and the ability to kill them if necessary)
 * Bluetooth Devices (Simple info on what is connected)
+![Monitor 1](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Monitor1.JPG)
+![Monitor 2](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Monitor2.JPG)
+![Monitor 3](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Monitor3.JPG)
+![Monitor 4](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Monitor4.JPG)
 
 ## Applications
 From the applications page, you can not only search what is available, but you can also install, update, and remove packages.
