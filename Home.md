@@ -52,9 +52,29 @@ From the monitor page, you can view these performance metrics:
 
 ## Applications
 From the applications page, you can not only search what is available, but you can also install, update, and remove packages.
-![Filter options and commands](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Manage1.JPG)
-![Searching for SNES](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Manage2.JPG)
+![Filter options and commands](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Applications1.JPG)
+![Searching for SNES](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Applications2.JPG)
+![Applications 3](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Applications3.JPG)
 
-## Script Update
+## Games
+From the games page, you can upload games or view existing ones.
+![Games 1](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Games1.JPG)
+![Games 2](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Games2.JPG)
+![Games 3](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Games3.JPG)
+![Games 4](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Games4.jpg)
+
+
+## Updates
 Grabs the latest and greatest RetroPie Web Console, RetroPie-Setup, and RetroPie-Extra scripts. After it executes, it will tell you specifics on regarding directory, success, git URL, and last update.
 ![Pull from Master](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Script%20Update.JPG)
+
+## Queue
+You can view you past, present, and potentially future application install requests through the easy to use Queue search.
+
+Includes these filters:
+* Status (All, Completed, Failed, Executing, Queued)
+* Priority (All, 1-10, 10+)
+* Minimum Date
+* Maximum Date
+![Queue 1](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Queue.JPG)
+![Queue 2](https://github.com/lashower/RetroPieWebConsole/blob/master/images/Queue2.JPG)
